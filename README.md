@@ -1,0 +1,2 @@
+# GreyMagic
+GreyMagic OS is Arch Based distro for cybersecurity and CTF
